@@ -1,0 +1,30 @@
+# Log files
+*.log
+/var/log/pve-utils/
+
+# Temporary files
+*.tmp
+*.temp
+/tmp/*
+
+# Downloaded images
+*.img
+*.qcow2
+*.iso
+
+# Backup files
+*.backup-*
+*.bak
+
+# OS files
+.DS_Store
+Thumbs.db
+*~
+
+# Editor files
+.vscode/
+*.swp
+*.swo
+
+# Local environment overrides
+.env.local
