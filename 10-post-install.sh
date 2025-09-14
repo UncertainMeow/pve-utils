@@ -14,7 +14,7 @@ fi
 
 log_info "Downloading community post-install script"
 cd /tmp
-curl -fsSL https://raw.githubusercontent.com/community-scripts/ProxmoxVE/main/misc/post-pve-install.sh -o post-pve-install.sh
+curl -fsSL https://raw.githubusercontent.com/community-scripts/ProxmoxVE/main/tools/pve/post-pve-install.sh -o post-pve-install.sh
 
 if [[ ! -f post-pve-install.sh ]]; then
   log_error "Failed to download post-install script"
